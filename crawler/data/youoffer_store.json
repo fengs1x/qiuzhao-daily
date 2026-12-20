@@ -244579,6 +244579,76 @@
    "apply_url": "https://chinacuc.zhiye.com/campus/jobs",
    "notice_url": "https://mp.weixin.qq.com/s/I095AqM51sm2fwEoeatESw",
    "id": "cff1ce80ba64c187"
+  },
+  "fd42258ca866e4e2": {
+   "source": "youoffer",
+   "name": "英科再生",
+   "company_type": "民企",
+   "location": "山东淄博上海奉贤山东青岛江苏镇江山东济南安徽六安北京海外",
+   "position": "生产类：装备工程师(机械、电气、自动化等相关专业)工艺工程师生产管理品质管理仓储管理。IT类：软件开发工程师 软件实施工程师 AI工程师软件开发工程师 软件实施工程师 AI工程师。营销类：国际销售代表 国内销售代表 产品专员数字营销专员 设计师。职能类：采购专员 人力资源专员 国际物流专员财务专员 生产计划专员 精益工程师。研发类：自动化研发工程师(机械、电气、自动化、控制等相关专业)材料研发工程师(材料类专业、塑料改性研究领域)",
+   "post_date": "2026-12-20",
+   "deadline": "招满为止",
+   "recruit_type": "秋招",
+   "target_years": "2027届",
+   "apply_url": "https://global-intco.jobs.feishu.cn/251907/position/list",
+   "notice_url": "https://mp.weixin.qq.com/s/ghaXOSt2lezOoP_rnApMzA",
+   "id": "fd42258ca866e4e2"
+  },
+  "0eb7e1494c709773": {
+   "source": "youoffer",
+   "name": "中国电科55所",
+   "company_type": "事业单位",
+   "location": "南京",
+   "position": "海外博士人才引进专项、人工智能赋能业务专项、半导体器件及工艺工程师、电源研发工程师、射频工程师、系统论证工程师、光电工程师、封装工程师、硬件电路设计师、软件工程师、陶瓷材料工程师、设备工程师",
+   "post_date": "2026-12-20",
+   "deadline": "招满为止",
+   "recruit_type": "秋招",
+   "target_years": "2027届",
+   "apply_url": "https://cetc55.zhaopin.com/",
+   "notice_url": "https://mp.weixin.qq.com/s/IXMZTxZhsMsWxeZqgFTTpA",
+   "id": "0eb7e1494c709773"
+  },
+  "db424c0147791767": {
+   "source": "youoffer",
+   "name": "星火教育",
+   "company_type": "民企",
+   "location": "深圳",
+   "position": "精品课堂素养教师 奥林匹克竞赛教练个性化授课教师市场推广类岗位",
+   "post_date": "2026-12-20",
+   "deadline": "招满为止",
+   "recruit_type": "秋招",
+   "target_years": "2026,2027届",
+   "apply_url": "https://szhr.xiaojiaoyu100.cn/?utm_source=wechat&utm_medium=article&sessionid=",
+   "notice_url": "https://mp.weixin.qq.com/s/-dYytfuzGICOaFnCuHIvtg",
+   "id": "db424c0147791767"
+  },
+  "a2832c283315b5e6": {
+   "source": "youoffer",
+   "name": "重庆城市通卡支付有限责任公司",
+   "company_type": "央国企",
+   "location": "重庆",
+   "position": "系统支持部系统运维工程师岗项目实施部技术支持岗",
+   "post_date": "2026-12-20",
+   "deadline": "2026-12-25",
+   "recruit_type": "秋招",
+   "target_years": "2027届",
+   "apply_url": "https://www.cqrc.net/gzw/index/postitem-27468.html",
+   "notice_url": "https://mp.weixin.qq.com/s/ekjT0U218tbDkBDIkcAtDg",
+   "id": "a2832c283315b5e6"
+  },
+  "f40b8e25d2c53c26": {
+   "source": "youoffer",
+   "name": "北京青年政治学院平谷学校教育集团",
+   "company_type": "事业单位",
+   "location": "北京",
+   "position": "高中教师岗位 初中教师岗位",
+   "post_date": "2026-12-20",
+   "deadline": "2027-01-30",
+   "recruit_type": "秋招",
+   "target_years": "2025,2026,2027届",
+   "apply_url": "https://mp.weixin.qq.com/s/rwQQRjVixLPBnKL_Np_ZAQ",
+   "notice_url": "https://mp.weixin.qq.com/s/rwQQRjVixLPBnKL_Np_ZAQ",
+   "id": "f40b8e25d2c53c26"
   }
  },
  "pages_done": [
@@ -245170,5 +245240,5 @@
   586,
   587
  ],
- "last_run": "2026-12-20 01:33:39"
+ "last_run": "2026-12-20 08:52:59"
 }
