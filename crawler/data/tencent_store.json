@@ -365,7 +365,7 @@
       "id": "1283126465243980800",
       "title": "算法-计算机视觉方向",
       "project": "应届毕业生",
-      "location": "深圳总部 北京 上海 广州",
+      "location": "深圳总部 北京 广州",
       "first_seen": "2026-10-10",
       "last_seen": "2026-12-25",
       "url": "https://join.qq.com/post_detail.html?postid=1283126465243980800"
@@ -630,15 +630,6 @@
       "first_seen": "2026-10-10",
       "last_seen": "2026-12-25",
       "url": "https://join.qq.com/post_detail.html?postid=1284317795626329088"
-    },
-    "1284317795630523392": {
-      "id": "1284317795630523392",
-      "title": "供应链管理",
-      "project": "应届毕业生",
-      "location": "深圳总部",
-      "first_seen": "2026-10-10",
-      "last_seen": "2026-12-25",
-      "url": "https://join.qq.com/post_detail.html?postid=1284317795630523392"
     },
     "1284317968595231744": {
       "id": "1284317968595231744",
@@ -1630,33 +1621,6 @@
       "last_seen": "2026-12-25",
       "url": "https://join.qq.com/post_detail.html?postid=1274481034578500754"
     },
-    "1274481034578500755": {
-      "id": "1274481034578500755",
-      "title": "微信小游戏-基于游戏研发管线的Agentic Coding 研究",
-      "project": "青云计划-应届生",
-      "location": "深圳总部",
-      "first_seen": "2026-10-10",
-      "last_seen": "2026-12-25",
-      "url": "https://join.qq.com/post_detail.html?postid=1274481034578500755"
-    },
-    "1274481034578500756": {
-      "id": "1274481034578500756",
-      "title": "微信游戏-用户数据驱动的交互式内容生成研究",
-      "project": "青云计划-应届生",
-      "location": "深圳总部",
-      "first_seen": "2026-10-10",
-      "last_seen": "2026-12-25",
-      "url": "https://join.qq.com/post_detail.html?postid=1274481034578500756"
-    },
-    "1274481034578500757": {
-      "id": "1274481034578500757",
-      "title": "微信游戏-生成式推荐系统研究",
-      "project": "青云计划-应届生",
-      "location": "深圳总部",
-      "first_seen": "2026-10-10",
-      "last_seen": "2026-12-25",
-      "url": "https://join.qq.com/post_detail.html?postid=1274481034578500757"
-    },
     "1274481034578500758": {
       "id": "1274481034578500758",
       "title": "微信小程序Agent-基于大语言模型的小程序功能组件（Skill）生成式编译技术研究",
@@ -1809,15 +1773,6 @@
       "first_seen": "2026-10-10",
       "last_seen": "2026-12-25",
       "url": "https://join.qq.com/post_detail.html?postid=1274736399219913734"
-    },
-    "1274781284287519744": {
-      "id": "1274781284287519744",
-      "title": "微信视频号-视频生成基座大模型算法研究",
-      "project": "青云计划-应届生",
-      "location": "深圳总部",
-      "first_seen": "2026-10-10",
-      "last_seen": "2026-12-25",
-      "url": "https://join.qq.com/post_detail.html?postid=1274781284287519744"
     },
     "1277774706262778880": {
       "id": "1277774706262778880",
@@ -2503,15 +2458,6 @@
       "last_seen": "2026-12-25",
       "url": "https://join.qq.com/post_detail.html?postid=1279259103218476033"
     },
-    "1280227308716025856": {
-      "id": "1280227308716025856",
-      "title": "优图实验室-原生多模态预训练技术研究",
-      "project": "青云计划-应届生",
-      "location": "上海",
-      "first_seen": "2026-10-10",
-      "last_seen": "2026-12-25",
-      "url": "https://join.qq.com/post_detail.html?postid=1280227308716025856"
-    },
     "1280227308716025859": {
       "id": "1280227308716025859",
       "title": "腾讯地图-多模态大模型融合建图研究",
@@ -2520,15 +2466,6 @@
       "first_seen": "2026-10-10",
       "last_seen": "2026-12-25",
       "url": "https://join.qq.com/post_detail.html?postid=1280227308716025859"
-    },
-    "1280227308716025861": {
-      "id": "1280227308716025861",
-      "title": "优图实验室-原生多模态Infra技术研究",
-      "project": "青云计划-应届生",
-      "location": "上海",
-      "first_seen": "2026-10-10",
-      "last_seen": "2026-12-25",
-      "url": "https://join.qq.com/post_detail.html?postid=1280227308716025861"
     },
     "1280285761769695232": {
       "id": "1280285761769695232",
@@ -2638,42 +2575,6 @@
       "last_seen": "2026-12-25",
       "url": "https://join.qq.com/post_detail.html?postid=1284497026289312768"
     },
-    "1286682442098688000": {
-      "id": "1286682442098688000",
-      "title": "优图实验室-大模型Code Agent模型效果评估与优化研究",
-      "project": "青云计划-应届生",
-      "location": "北京 上海",
-      "first_seen": "2026-10-10",
-      "last_seen": "2026-12-25",
-      "url": "https://join.qq.com/post_detail.html?postid=1286682442098688000"
-    },
-    "1286682452181794816": {
-      "id": "1286682452181794816",
-      "title": "优图实验室-Agentic RAG相关技术研究",
-      "project": "青云计划-应届生",
-      "location": "深圳总部",
-      "first_seen": "2026-10-10",
-      "last_seen": "2026-12-25",
-      "url": "https://join.qq.com/post_detail.html?postid=1286682452181794816"
-    },
-    "1286682452181794817": {
-      "id": "1286682452181794817",
-      "title": "优图实验室-图文(含OCR)多模态视觉细粒度理解研究",
-      "project": "青云计划-应届生",
-      "location": "上海 合肥",
-      "first_seen": "2026-10-10",
-      "last_seen": "2026-12-25",
-      "url": "https://join.qq.com/post_detail.html?postid=1286682452181794817"
-    },
-    "1286682452181794818": {
-      "id": "1286682452181794818",
-      "title": "优图实验室-多模态Code Agent 技术研究",
-      "project": "青云计划-应届生",
-      "location": "深圳总部 北京 上海",
-      "first_seen": "2026-10-10",
-      "last_seen": "2026-12-25",
-      "url": "https://join.qq.com/post_detail.html?postid=1286682452181794818"
-    },
     "1286744553994731520": {
       "id": "1286744553994731520",
       "title": "微信智能视频图像编码、增强处理与传输技术研究",
@@ -2718,15 +2619,6 @@
       "first_seen": "2026-10-10",
       "last_seen": "2026-12-25",
       "url": "https://join.qq.com/post_detail.html?postid=1289260972397445123"
-    },
-    "1289694571357701120": {
-      "id": "1289694571357701120",
-      "title": "优图实验室-原生多模态后训练技术研究",
-      "project": "青云计划-应届生",
-      "location": "深圳总部",
-      "first_seen": "2026-10-10",
-      "last_seen": "2026-12-25",
-      "url": "https://join.qq.com/post_detail.html?postid=1289694571357701120"
     },
     "1289994478656307200": {
       "id": "1289994478656307200",
@@ -3205,6 +3097,15 @@
       "last_seen": "2026-12-25",
       "url": "https://join.qq.com/post_detail.html?postid=1331293544987829248"
     },
+    "2136346268312723456": {
+      "id": "2136346268312723456",
+      "title": "Tencent Cloud Sales Trainee 108551",
+      "project": "应届毕业生",
+      "location": "US-California-Palo Alto",
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-25",
+      "url": "https://join.qq.com/post_detail.html?postid=2136346268312723456"
+    },
     "2136044262515724288": {
       "id": "2136044262515724288",
       "title": "Software Engineer II 108559",
@@ -3375,15 +3276,6 @@
       "first_seen": "2026-10-10",
       "last_seen": "2026-12-25",
       "url": "https://join.qq.com/post_detail.html?postid=2076597566186893312"
-    },
-    "2135923469970493440": {
-      "id": "2135923469970493440",
-      "title": "Researcher Intern 108545",
-      "project": "青云计划-应届生",
-      "location": "US-California-Palo Alto",
-      "first_seen": "2026-12-24",
-      "last_seen": "2026-12-25",
-      "url": "https://join.qq.com/post_detail.html?postid=2135923469970493440"
     },
     "2133401854829318144": {
       "id": "2133401854829318144",
